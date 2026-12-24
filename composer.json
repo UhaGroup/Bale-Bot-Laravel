@@ -20,7 +20,7 @@
     ],
     "homepage": "https://github.com/ErfanVahabpour/Bale-Bot-SDK",
     "require": {
-        "php": "^8.2",
+        "php": "^8.4",
         "ext-json": "*",
         "guzzlehttp/guzzle": "^7.8 || ^8.0",
         "guzzlehttp/psr7": "^2.7 || ^3.0"
