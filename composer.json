@@ -15,15 +15,7 @@
     "authors": [
         {
             "name": "Erfan Vahabpour",
-            "email": "erfanvahabpour@yahoo.com",
-            "homepage": "https://erfanvahabpour.ir/",
             "role": "Developer"
-        }
-    ],
-    "funding": [
-        {
-            "type": "aqayepardakht",
-            "url": "https://aqayepardakht.ir/efive"
         }
     ],
     "homepage": "https://github.com/ErfanVahabpour/Bale-Bot-SDK",
