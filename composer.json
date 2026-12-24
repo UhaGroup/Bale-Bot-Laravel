@@ -1,5 +1,5 @@
 {
-    "name": "erfanvahabpour/bale-bot-sdk",
+    "name": "uhagroup/bale-bot-laravel",
     "description": "The Unofficial Bale Bot API PHP SDK",
     "license": "BSD-4-Clause",
     "type": "library",
@@ -20,10 +20,6 @@
             "role": "Developer"
         }
     ],
-    "support": {
-        "email": "info@efive.net",
-        "docs": "https://bale-bot-sdk.efive.net"
-    },
     "funding": [
         {
             "type": "aqayepardakht",
